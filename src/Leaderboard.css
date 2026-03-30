@@ -1,0 +1,58 @@
+.leaderboard {
+  width: 100%;
+  max-width: 350px;
+  margin: 0 auto;
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 10px;
+  border: 2px solid #333;
+  box-shadow: 0 0 15px rgba(0, 255, 0, 0.2);
+}
+
+.leaderboard h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #00ff00;
+  text-shadow: 0 0 5px rgba(0, 255, 0, 0.3);
+}
+
+.leaderboard ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.leaderboard li {
+  padding: 12px 0;
+  margin: 5px 0;
+  font-size: 16px;
+  color: #cccccc;
+  border-bottom: 1px solid #333;
+  text-align: left;
+}
+
+.leaderboard li:last-child {
+  border-bottom: none;
+}
+
+.leaderboard li:nth-child(1) {
+  color: #ffd700;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.leaderboard li:nth-child(2) {
+  color: #c0c0c0;
+  font-weight: bold;
+}
+
+.leaderboard li:nth-child(3) {
+  color: #cd7f32;
+  font-weight: bold;
+}
+
+.leaderboard p {
+  color: #999999;
+  font-size: 14px;
+  margin: 0;
+}

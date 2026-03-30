@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/snake-game/static/css/main.0da9e0fc.css",
+    "main.js": "/snake-game/static/js/main.efcd45e3.js",
+    "static/js/453.9d5ba2dc.chunk.js": "/snake-game/static/js/453.9d5ba2dc.chunk.js",
+    "index.html": "/snake-game/index.html",
+    "main.0da9e0fc.css.map": "/snake-game/static/css/main.0da9e0fc.css.map",
+    "main.efcd45e3.js.map": "/snake-game/static/js/main.efcd45e3.js.map",
+    "453.9d5ba2dc.chunk.js.map": "/snake-game/static/js/453.9d5ba2dc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0da9e0fc.css",
+    "static/js/main.efcd45e3.js"
+  ]
+}
